@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\HW-21\HW-21\bin\Debug\net10.0\HW-21.exe
+C:\Users\user\Desktop\HW-21\HW-21\bin\Debug\net10.0\HW-21.deps.json
+C:\Users\user\Desktop\HW-21\HW-21\bin\Debug\net10.0\HW-21.runtimeconfig.json
+C:\Users\user\Desktop\HW-21\HW-21\bin\Debug\net10.0\HW-21.dll
+C:\Users\user\Desktop\HW-21\HW-21\bin\Debug\net10.0\HW-21.pdb
+C:\Users\user\Desktop\HW-21\HW-21\obj\Debug\net10.0\HW-21.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\HW-21\HW-21\obj\Debug\net10.0\HW-21.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\HW-21\HW-21\obj\Debug\net10.0\HW-21.AssemblyInfo.cs
+C:\Users\user\Desktop\HW-21\HW-21\obj\Debug\net10.0\HW-21.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\HW-21\HW-21\obj\Debug\net10.0\HW-21.dll
+C:\Users\user\Desktop\HW-21\HW-21\obj\Debug\net10.0\refint\HW-21.dll
+C:\Users\user\Desktop\HW-21\HW-21\obj\Debug\net10.0\HW-21.pdb
+C:\Users\user\Desktop\HW-21\HW-21\obj\Debug\net10.0\HW-21.genruntimeconfig.cache
+C:\Users\user\Desktop\HW-21\HW-21\obj\Debug\net10.0\ref\HW-21.dll
